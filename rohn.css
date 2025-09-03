@@ -1,0 +1,94 @@
+* {
+    margin: 10px;
+    padding: 0px;
+}
+.bg-red {
+    background-color: red;
+    color: white;
+    font-size: 32px;
+    display: inline;
+}
+.Success  {
+    background-color: green;
+    color: whitesmoke;
+    font-size: 32px;
+    display: inline;
+  
+
+}
+.Error  {
+    background-color: red;
+    color: white;
+    font-size: 32px;
+    display: inline;
+}
+.Warning {
+     background-color: orange;
+    color: whitesmoke;
+    font-size: 32px;
+    display: inline;
+    
+}
+.btn {
+    width: 200px;
+    height: 40px;
+    border: solid blueviolet 2px;
+}
+.click {
+    border: solid black 2px;
+    display: inline-block;
+    padding: 10px 5px 10px 5px;
+    border-radius: 10px;
+    image-rendering: auto;
+}
+.rec {
+    width: 100px;
+    height: 100px;
+    background-color: rebeccapurple;
+}
+.circle {
+    width: 100px;
+    height: 100px;
+    background-color: rebeccapurple;
+  border-radius: 50%;
+}
+.Full {
+    font-size: 24px;
+    color: orange;
+}
+.circle {
+width: 100px;
+height: 100px;
+border-radius: 50%;
+display: inline-block;
+}
+.Mid {
+    font-size: 24px;
+    color: orange;
+}
+.Phy {
+    font-size: 24px;
+    color: orange;
+}
+.view {
+   width: 100px;
+   height: 40px;
+   background-color: green;
+   color: white;
+}
+.DR {
+   width: 100px;
+   height: 40px;
+   background-color: green;
+   color: white;
+}
+.Full {
+    font-size: 24px;
+    color: orange;
+}
+.cc {
+    width: 100px;
+height: 100px;
+border-radius: 50%
+display: inline-block;
+}
