@@ -1,0 +1,15 @@
+format document with
+          inatall prettier extension
+         right click >> format document with >> configure default format >> prettier
+         go to setting search format on save tick the check box
+         
+         Block element
+             always starts from new line
+             consume whole horizontal space
+             example: p, h, div....
+
+
+         Inline element
+             starts from available space
+             cosume space as much as it required 
+             example: span, a 
